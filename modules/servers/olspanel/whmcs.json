@@ -1,0 +1,25 @@
+{
+  "schema": "1.2",
+  "type": "whmcs-servers",
+  "name": "olspanel",
+  "license": "proprietary",
+  "category": "webhosting",
+  "description": {
+    "name": "OLSPanel",
+    "tagline": "A linux based web hosting control panel."
+  },
+  "logo": {
+    "filename": "logo.png"
+  },
+  "support": {
+    "homepage": "https:\/\/www.olspanel.com\/",
+    "support_url": "https:\/\/www.olspanel.com\/support.php",
+    "docs_url": "https:\/\/go.whmcs.com\/2277\/olspanel"
+  },
+  "authors": [
+    {
+      "name": "WHMCS",
+      "homepage": "https:\/\/www.whmcs.com\/"
+    }
+  ]
+}
